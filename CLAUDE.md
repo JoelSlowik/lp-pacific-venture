@@ -10,8 +10,8 @@
 
 ## Current Stage: Demo
 - **Demo URL**: pacific-venture-demo.launchedon.ai
-- **Repo**: JoelSlowik/lp-client-pacific-venture-pv001
-- **Vercel Project**: lp-pv001 (team: lp-builds)
+- **Repo**: JoelSlowik/lp-pacific-venture
+- **Vercel Project**: lp-pacific-venture (team: lp-builds)
 
 ## Site Details
 - Dark nautical theme (Oswald + Inter, navy/gold palette)
